@@ -1,0 +1,53 @@
+{
+  "AU": {
+    "2020-21": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.19 },
+      { "limit": 120000, "baseTax": 5092, "rate": 0.325 },
+      { "limit": 180000, "baseTax": 29467, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51667, "rate": 0.45 }
+    ],
+    "2021-22": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.19 },
+      { "limit": 120000, "baseTax": 5092, "rate": 0.325 },
+      { "limit": 180000, "baseTax": 29467, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51667, "rate": 0.45 }
+    ],
+    "2022-23": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.19 },
+      { "limit": 120000, "baseTax": 5092, "rate": 0.325 },
+      { "limit": 180000, "baseTax": 29467, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51667, "rate": 0.45 }
+    ],
+    "2023-24": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.19 },
+      { "limit": 120000, "baseTax": 5092, "rate": 0.325 },
+      { "limit": 180000, "baseTax": 29467, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51667, "rate": 0.45 }
+    ],
+    "2024-25": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.16 },
+      { "limit": 135000, "baseTax": 4288, "rate": 0.3 },
+      { "limit": 190000, "baseTax": 31288, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51638, "rate": 0.45 }
+    ],
+    "2025-26": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.16 },
+      { "limit": 135000, "baseTax": 4288, "rate": 0.3 },
+      { "limit": 190000, "baseTax": 31288, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51638, "rate": 0.45 }
+    ],
+    "2026-27": [
+      { "limit": 18200, "baseTax": 0, "rate": 0 },
+      { "limit": 45000, "baseTax": 0, "rate": 0.15 },
+      { "limit": 135000, "baseTax": 4288, "rate": 0.3 },
+      { "limit": 190000, "baseTax": 31288, "rate": 0.37 },
+      { "limit": Infinity, "baseTax": 51638, "rate": 0.45 }
+    ]
+  }
+}
